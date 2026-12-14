@@ -1,4 +1,4 @@
-# Picks Liga MX - 2026-12-13
+# Picks Liga MX - 2026-12-14
 
 No hay partidos de Liga MX programados para hoy.
 
